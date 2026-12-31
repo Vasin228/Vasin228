@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .border { fill: none; stroke: #21262d; stroke-width: 1; }
+      .col {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+        font-size: 13px;
+        fill: #2ea043;
+        opacity: 0.30;
+        writing-mode: tb;
+        letter-spacing: 3px;
+      }
+      .col-dim {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+        font-size: 12px;
+        fill: #238636;
+        opacity: 0.18;
+        writing-mode: tb;
+        letter-spacing: 4px;
+      }
+      .r1 { animation: fall 7.2s linear infinite; }
+      .r2 { animation: fall 9.4s linear infinite -2.1s; }
+      .r3 { animation: fall 6.3s linear infinite -4.5s; }
+      .r4 { animation: fall 10.8s linear infinite -1.3s; }
+      .r5 { animation: fall 8.1s linear infinite -5.2s; }
+      .r6 { animation: fall 6.9s linear infinite -3.4s; }
+      .r7 { animation: fall 11.2s linear infinite -6.1s; }
+      .r8 { animation: fall 7.7s linear infinite -0.8s; }
+      @keyframes fall {
+        0%   { transform: translateY(-240px); }
+        100% { transform: translateY(280px); }
+      }
+
+      /* Background Pong */
+      .net { stroke: #3fb950; stroke-width: 1.5; stroke-dasharray: 5 7; opacity: 0.20; }
+      .paddle { fill: #3fb950; opacity: 0.45; }
+      .ball { fill: #7ee787; opacity: 0.72; }
+      .ball-anim { animation: ballMove 5.5s linear infinite; }
+      .p-left { animation: leftMove 5.5s ease-in-out infinite; }
+      .p-right { animation: rightMove 5.5s ease-in-out infinite; }
+      @keyframes ballMove {
+        0%   { transform: translate(31px, 114px); }
+        20%  { transform: translate(320px, 16px); }
+        50%  { transform: translate(763px, 152px); }
+        76%  { transform: translate(400px, 218px); }
+        100% { transform: translate(31px, 114px); }
+      }
+      @keyframes leftMove {
+        0%   { transform: translateY(95px); }
+        25%  { transform: translateY(42px); }
+        50%  { transform: translateY(120px); }
+        78%  { transform: translateY(148px); }
+        100% { transform: translateY(95px); }
+      }
+      @keyframes rightMove {
+        0%   { transform: translateY(68px); }
+        28%  { transform: translateY(96px); }
+        50%  { transform: translateY(133px); }
+        75%  { transform: translateY(156px); }
+        100% { transform: translateY(68px); }
+      }
+
+      /* Foreground text */
+      .veil { fill: #0d1117; opacity: 0.76; }
+      .title {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #e6edf3;
+        letter-spacing: 1px;
+      }
+      .text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+        font-size: 14px;
+        fill: #8b949e;
+      }
+      .cursor {
+        fill: #3fb950;
+        animation: blink 1.1s steps(1) infinite;
+      }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+    <clipPath id="clip">
+      <rect x="0" y="0" width="800" height="240" rx="8" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect class="bg" width="800" height="240" rx="8" />
+
+    <!-- Layer 1: Matrix rain -->
+    <text class="col-dim r1" x="24"  y="0">010110101011</text>
+    <text class="col r3"     x="58"  y="0">ｱｲｳｴｵｶｷｸｹ0110</text>
+    <text class="col-dim r5" x="96"  y="0">101001110101</text>
+    <text class="col r2"     x="138" y="0">ｻｼｽｾｿﾀﾁ01011</text>
+    <text class="col-dim r7" x="176" y="0">001101011010</text>
+    <text class="col r4"     x="218" y="0">ﾅﾆﾇﾈﾉﾊﾋ10010</text>
+    <text class="col-dim r6" x="260" y="0">110010100110</text>
+    <text class="col r8"     x="304" y="0">ﾏﾐﾑﾒﾓﾔﾕ01101</text>
+    <text class="col-dim r2" x="348" y="0">011010011100</text>
+    <text class="col r5"     x="392" y="0">ﾗﾘﾙﾚﾛﾜﾝ10101</text>
+    <text class="col-dim r1" x="436" y="0">100101101001</text>
+    <text class="col r7"     x="480" y="0">ｶｷｸｹｺｻｼ01010</text>
+    <text class="col-dim r3" x="524" y="0">010111001011</text>
+    <text class="col r6"     x="568" y="0">ﾀﾁﾂﾃﾄﾅﾆ11010</text>
+    <text class="col-dim r8" x="612" y="0">110100101100</text>
+    <text class="col r4"     x="656" y="0">ﾊﾋﾌﾍﾎﾏﾐ01110</text>
+    <text class="col-dim r2" x="700" y="0">001011010011</text>
+    <text class="col r1"     x="742" y="0">ﾔﾕﾖﾗﾘﾙ101010</text>
+    <text class="col-dim r5" x="778" y="0">101101001101</text>
+
+    <!-- Layer 2: Background Pong -->
+    <line class="net" x1="400" y1="14" x2="400" y2="226" />
+    <g class="p-left">
+      <rect class="paddle" x="24" y="0" width="5" height="44" />
+    </g>
+    <g class="p-right">
+      <rect class="paddle" x="771" y="0" width="5" height="44" />
+    </g>
+    <g class="ball-anim">
+      <rect class="ball" x="0" y="0" width="7" height="7" />
+    </g>
+
+    <!-- Layer 3: Soft dark veil + foreground text -->
+    <rect class="veil" x="110" y="64" width="580" height="114" rx="8" />
+    <text class="title" x="400" y="108" text-anchor="middle">Hey, I'm Vasin228</text>
+    <text class="text"  x="400" y="138" text-anchor="middle">messing around with tech stuff — mostly ports,</text>
+    <text class="text"  x="388" y="160" text-anchor="middle">mods, and utilities for Nintendo Switch.</text>
+    <rect class="cursor" x="556" y="148" width="8" height="14" />
+
+    <rect class="border" x="0.5" y="0.5" width="799" height="239" rx="8" />
+  </g>
+</svg>
